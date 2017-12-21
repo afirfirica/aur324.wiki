@@ -1,4 +1,4 @@
-1. Please install icecast server as described in "How to install icecast server with Auto DJ Free.html" page
+1. Please install icecast server as described in "[How to install icecast server on Debian OS](https://freevps.us/thread-11358.html)".
 
 2. Setup configuration
 /etc/icecast2/icecast.xml
